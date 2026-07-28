@@ -1,7 +1,29 @@
+# Python environments and caches
 .venv/
-.vscode/
-
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration
 .env
+!.env.example
+
+# Generated Chroma databases
+data/chroma/
+data/chroma_demo/
+data/chroma*/
+data/*chroma*/
+data/*/chroma*/
+
+# Editors and operating systems
+.idea/
+.vscode/
 .DS_Store
+Thumbs.db
+*.swp
+*.swo

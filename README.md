@@ -162,13 +162,8 @@ export LOCAL_AI_DATA_DIR="$HOME/.local/share/local_ai"
 export OLLAMA_BASE_URL="http://localhost:11434"
 ```
 
-## Tests
-
-The unit tests use the standard library's `unittest` and mock Ollama calls, so
-they do not require a running Ollama server:
 
 ```bash
-python -m unittest discover -s tests -v
 python -m scripts.12_test_intent
 python -m compileall -q app scripts tests
 git diff --check
@@ -188,11 +183,3 @@ Ollama or an already-ingested collection.
 - Semantic retrieval has no evaluation-backed relevance threshold yet.
 - ChromaDB is local and intended for a single-user workflow.
 
-## Roadmap
-
-- Incremental indexing based on file identity and content hashes.
-- Safe updates and deletion of stale chunks without resetting a collection.
-- Retrieval and answer-quality evaluation datasets and metrics.
-- Batched embedding and ingestion for better throughput.
-- Configurable retrieval thresholds and reranking.
-- OCR and richer document-format support.
